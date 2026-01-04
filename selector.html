@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors in css</title>
+    <style>
+        /* universal selector */
+        *{
+            color: red;
+        }
+      /* id selector  */
+      #username {
+        color: blue;
+        font-style: italic;
+      }
+      /* class selector */
+      .course {
+        text-align: center;
+        color: red !important;
+      }
+      .python {
+        color: white;
+        background-color: yellow;
+      }
+      .container{
+        background-color: black;
+    }
+
+    .container .first-child{
+        color: white;
+    }
+    </style>
+</head>
+<body>
+    <!-- class, id, universal, tag -->
+     <h1 id="username">Amisha Gautam</h1>
+
+     <h2 class="course python">we are learing python with django</h2>
+     <h2 class="python">we are learning css</h2>
+     <div class="container">
+        <p class="first-child"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea illo non, ullam voluptate assumenda fuga commodi repudiandae voluptates eaque nobis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, fuga.</p>
+     </div>
+</body>
+</html>
